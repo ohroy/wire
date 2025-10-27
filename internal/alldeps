@@ -1,0 +1,5 @@
+github.com/google/subcommands
+github.com/ohroy/wire
+github.com/pmezard/go-difflib
+golang.org/x/mod
+golang.org/x/tools
